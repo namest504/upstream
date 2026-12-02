@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "upstream",
+  "description": "Skills that do the checking before a human reviewer has to.",
+  "owner": {
+    "name": "namest504"
+  },
+  "plugins": [
+    {
+      "name": "upstream",
+      "description": "Do the checking before a human has to. Skills for getting a change ready for review and for reviewing other people's changes, in any repository.",
+      "source": "./"
+    }
+  ]
+}

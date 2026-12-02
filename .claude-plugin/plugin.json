@@ -1,0 +1,8 @@
+{
+  "name": "upstream",
+  "description": "Do the checking before a human has to. Skills for getting a change ready for review and for reviewing other people's changes, in any repository.",
+  "author": {
+    "name": "namest504"
+  },
+  "skills": "./skills/"
+}
