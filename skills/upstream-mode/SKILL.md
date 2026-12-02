@@ -12,7 +12,7 @@ Bundled skills live at `../<name>/SKILL.md` from this file.
 
 ## Settle four things first
 
-1. **The change.** A pull request, a merge request, a branch, or a local diff. Record its base, head, and merge base before you read anything else.
+1. **The change.** A pull request, a merge request, a branch, or uncommitted work in a checkout. Record its base, head, and merge base before you read anything else. Commits can be pinned as they are. Uncommitted work has to be frozen into a snapshot commit first with `scripts/snapshot.sh`. If the checkout is dirty, the report always says which uncommitted paths were reviewed and which were not. `principle-pin-the-commit` covers both cases.
 2. **Your role.** You are the author when the change is yours or your user's and a person will review it next. You are the reviewer when someone else wrote it, or when an agent wrote it and your user has not accepted it yet. If you wrote the change in this session, you are the author and your user is the first reviewer.
 3. **The venue.** It decides whose time you are saving and which rules you read.
 
@@ -78,7 +78,7 @@ You own what subagents return. Check each finding against the code or a run befo
 Write the report in the user's language. Write text meant for a forge in the project's language. Keep this order.
 
 1. **What the change does**, in plain words. As a reviewer, assume the user has never seen it. Say whether it is a feature or a fix, what happened before and in which situation, and what the change does about it. Use one real example. Write this from the code you read, and do not copy the description.
-2. **What you pinned.** Base, head, and the rule files you used.
+2. **What you pinned.** Base, head, and the rule files you used. For uncommitted work, add the snapshot's scope and the changed paths it left out.
 3. **What you checked.** Each item carries its label: run (command and result), read (file and line), or not verified (why, and what would settle it).
 4. **Decisions waiting on the user.** Each one has its evidence, the options, and the option you recommend.
 5. **Out of scope.** Follow-up candidates, kept apart from the decisions above.

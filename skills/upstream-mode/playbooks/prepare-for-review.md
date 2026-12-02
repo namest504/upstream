@@ -2,7 +2,7 @@
 
 You are the author. You are done when a reviewer could judge this change without rerunning or re-searching anything.
 
-1. **Pin.** Record the base, head, and merge base. Write the purpose of the change in one sentence and name the smallest change that meets it. (`principle-pin-the-commit`)
+1. **Pin.** Record the base, head, and merge base. If the checkout has uncommitted work, follow the "Uncommitted work" part of the principle first. Write the purpose of the change in one sentence and name the smallest change that meets it. (`principle-pin-the-commit`)
 2. **Read the rules.** Read the project's documents and templates at their latest version, then the user's rule file. (`principle-read-the-project-fresh`)
 3. **Check the scope.** Compare the diff with the purpose. Take out what does not serve it. For each case that passes through the changed lines and worked before, confirm the result is the same. (`principle-stay-in-scope`)
 4. **Answer the check questions.** If the rule file has numbered check questions, go through all of them, one at a time, against the diff. Answer each with one of: not applicable, no problem, candidate, could not verify. Without a rule file, use the principles under Evidence and Scope in the mode's index as the questions.
@@ -14,6 +14,6 @@ You are the author. You are done when a reviewer could judge this change without
    - A reviewer on another vendor's model, if one is available, gets only the scope and looks for defects and gaps in the tests.
 
    Keep a finding only after you confirm it against the code or a run. If you skipped one of the two, say which one and why.
-9. **Start over if the head moved.** If any step above added a commit, pin the new head and repeat steps 3 to 8 for it.
+9. **Start over if the head moved.** If any step above added a commit, or `snapshot.sh verify` fails, pin the new head and repeat steps 3 to 8 for it.
 10. **Write the description.** Use the project's template. Put the problem first, then what changed and why. Every sentence must be true at the pinned head. Include the sibling list and the labeled checks.
 11. **Report, then publish.** Give the user the report in the mode's order. Anything that leaves the machine goes through the **publish** skill. If nothing leaves the machine, the report is the review request.

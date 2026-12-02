@@ -37,7 +37,7 @@ It posts nothing without your approval. The `publish` skill shows the exact text
 
 | Skill | What it does |
 |---|---|
-| `upstream-mode` | Entry point. Holds the principle index, the two playbooks, and the brief that subagents read first. |
+| `upstream-mode` | Entry point. Holds the principle index, the two playbooks, the brief that subagents read first, and a script that freezes uncommitted work so it can be reviewed like a commit. |
 | `publish` | The last step before a push, a PR or MR, a comment, or an approval. |
 | `principle-*` | Eleven short rules. The mode reads one when a step needs it. |
 
@@ -64,3 +64,5 @@ Project documents and your own rule file for a repository both outrank this stac
 ## Status
 
 So far this has the principles, the mode with two playbooks (prepare for review, review a change), and `publish`. Still to come: tools that collect a project's past reviews and turn them into check questions, a script for the revert-and-rerun proof, and a setup skill.
+
+After changing the snapshot script, run `bash tests/snapshot.test.sh`.
